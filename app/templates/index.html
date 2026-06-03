@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Universal Media Downloader</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Universal Media Downloader</h1>
+
+        <p>Download TikTok, Instagram, YouTube Videos</p>
+
+        <div class="input-group">
+
+            <input type="text" id="urlInput" placeholder="Paste video URL here...">
+
+            <button onclick="downloadMedia()">
+                Download
+            </button>
+
+        </div>
+
+        <div id="result" class="result hidden">
+
+            <div id="skeleton">
+
+                <div class="skeleton-thumb"></div>
+
+                <div class="skeleton-line"></div>
+
+                <div class="skeleton-line short"></div>
+
+            </div>
+
+            <div id="content" class="hidden">
+
+                <img id="thumbnail">
+
+                <h2 id="title"></h2>
+
+                <p id="uploader"></p>
+
+                <p id="platform"></p>
+
+                <a id="downloadBtn" download>
+                    Download Video
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="/static/js/app.js"></script>
+
+</body>
+
+</html>
